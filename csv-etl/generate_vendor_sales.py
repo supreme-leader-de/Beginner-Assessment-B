@@ -25,5 +25,5 @@ df = pd.DataFrame(data, columns=["order_id","customer_id","order_date","amount",
 # Add duplicates
 df = pd.concat([df, df.sample(100)])
 
-df.to_csv("vendor_sales.csv", index=False)
+df.to_csv("Beginner-Assessment-B\csv-etl\data\vendor_sales.csv", index=False)
 print("Generated 2100 records with duplicates.")
