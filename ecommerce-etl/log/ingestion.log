@@ -1,0 +1,80 @@
+2026-07-08 17:50:23,557 - INFO - Error while receiving.
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+2026-07-08 17:50:23,559 - INFO - Closing down clientserver connection
+2026-07-08 17:50:23,559 - ERROR - Exception while sending command.
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 566, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2026-07-08 17:50:23,561 - INFO - Error while receiving.
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/core/context.py", line 408, in signal_handler
+    self.cancelAllJobs()
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/core/context.py", line 2506, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+    ^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/errors/exceptions/captured.py", line 263, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/protocol.py", line 335, in get_return_value
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o20.sc
+2026-07-08 17:50:23,564 - INFO - Closing down clientserver connection
+2026-07-08 17:50:23,564 - ERROR - Exception while sending command.
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/core/context.py", line 408, in signal_handler
+    self.cancelAllJobs()
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/core/context.py", line 2506, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+    ^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/pyspark/errors/exceptions/captured.py", line 263, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/protocol.py", line 335, in get_return_value
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o20.sc
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/puru-khedre/Desktop/Beginner-Assessment-B/venv/lib/python3.12/site-packages/py4j/clientserver.py", line 566, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2026-07-08 17:50:23,564 - INFO - Closing down clientserver connection
+2026-07-08 17:50:23,565 - INFO - Closing down clientserver connection
