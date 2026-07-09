@@ -1,0 +1,5 @@
+2026-07-08 17:55:23,659 - INFO - Product Ingestion Started
+2026-07-08 17:55:23,808 - INFO - Products Read : 5000
+2026-07-08 17:55:23,944 - INFO - Rows Inserted : 5000
+2026-07-08 17:55:23,944 - INFO - Product Ingestion Completed
+2026-07-08 17:55:24,322 - INFO - Closing down clientserver connection

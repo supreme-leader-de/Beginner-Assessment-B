@@ -1,0 +1,17 @@
+2026-07-08 12:51:18,718 - INFO - ETL Job Started
+2026-07-08 12:51:18,854 - INFO - Rows Read: 2100
+2026-07-08 12:51:18,854 - INFO - Duplicate Rows Found: 100
+2026-07-08 12:51:18,854 - INFO - Removing duplicate rows...
+2026-07-08 12:51:18,857 - INFO - Duplicates removed successfully
+2026-07-08 12:51:19,072 - INFO - After removing duplicates row count: 2000
+2026-07-08 12:51:19,650 - INFO - Standardizing dates: None
+2026-07-08 12:51:20,286 - INFO - Normalizing country column: None
+2026-07-08 12:51:21,156 - INFO - Null values in order_id: 0
+2026-07-08 12:51:21,156 - INFO - Null values in customer_id: 0
+2026-07-08 12:51:21,156 - INFO - Null values in order_date: 0
+2026-07-08 12:51:21,157 - INFO - Null values in amount: 976
+2026-07-08 12:51:21,157 - INFO - Null values in country: 0
+2026-07-08 12:51:21,157 - INFO - Filling missing amounts with 0
+2026-07-08 12:51:21,331 - INFO - Rows Written: 2000
+2026-07-08 12:51:21,331 - INFO - Output saved to output/cleaned_sales.csv
+2026-07-08 12:51:21,785 - INFO - ETL Job Completed Successfully

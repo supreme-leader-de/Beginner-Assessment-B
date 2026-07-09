@@ -1,0 +1,30 @@
+2026-07-08 18:00:01,861 - INFO - ETL Pipeline Started
+2026-07-08 18:00:05,712 - INFO - Orders Read : 8000
+2026-07-08 18:00:05,988 - INFO - Customers Read : 55000
+2026-07-08 18:00:06,233 - INFO - Products Read : 5000
+2026-07-08 18:00:07,340 - INFO - Orders Duplicate Rows : 0
+2026-07-08 18:00:07,340 - INFO - Orders No Duplicate Rows Found
+2026-07-08 18:00:08,671 - INFO - Customers Duplicate Rows : 0
+2026-07-08 18:00:08,671 - INFO - Customers No Duplicate Rows Found
+2026-07-08 18:00:09,292 - INFO - Products Duplicate Rows : 0
+2026-07-08 18:00:09,293 - INFO - Products No Duplicate Rows Found
+2026-07-08 18:00:09,464 - INFO - Null Handling Completed
+2026-07-08 18:00:09,525 - INFO - Date Conversion Completed
+2026-07-08 18:00:10,213 - INFO - Fact Orders Created : 8741 rows
+2026-07-08 18:00:10,449 - INFO - Feature Engineering Completed
+2026-07-08 18:00:11,319 - INFO - Analytics Orders Created : 15 rows
+2026-07-08 18:00:12,981 - INFO - Analytics Orders written to Parquet
+2026-07-08 18:00:13,815 - INFO - Analytics Orders written to PostgreSQL
+2026-07-08 18:00:14,341 - INFO - Rows Written : 15
+2026-07-08 18:00:14,341 - INFO - ETL Pipeline Completed Successfully
+2026-07-08 18:01:44,811 - INFO - SQL KPI Job Started
+2026-07-08 18:01:53,520 - INFO - Analytics Orders Read : 15
+2026-07-08 18:01:53,803 - INFO - Temp View Created : analytics_orders
+2026-07-08 18:01:53,804 - INFO - Executing Total Orders KPI
+2026-07-08 18:01:54,510 - INFO - Executing Total Revenue KPI
+2026-07-08 18:01:54,815 - INFO - Executing Monthly Sales KPI
+2026-07-08 18:01:55,677 - INFO - Executing Average Order Value KPI
+2026-07-08 18:01:55,937 - INFO - Executing Revenue by Category KPI
+2026-07-08 18:01:56,290 - INFO - Executing Top Categories KPI
+2026-07-08 18:01:56,528 - INFO - SQL KPI Job Completed
+2026-07-08 18:01:56,834 - INFO - Closing down clientserver connection

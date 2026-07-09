@@ -1,0 +1,5 @@
+2026-07-08 17:50:37,170 - INFO - Ingestion Started
+2026-07-08 17:50:37,301 - INFO - Orders Read : 8000
+2026-07-08 17:50:37,419 - INFO - Inserted : 8000
+2026-07-08 17:50:37,419 - INFO - Ingestion Completed
+2026-07-08 17:50:38,334 - INFO - Closing down clientserver connection
