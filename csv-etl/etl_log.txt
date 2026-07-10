@@ -1,0 +1,16 @@
+2026-07-08 15:29:32,913 - INFO - Closing down clientserver connection
+2026-07-08 15:43:54,373 - INFO - Reading CSV
+2026-07-08 15:43:54,742 - INFO - Dhow DF
+2026-07-08 15:43:55,353 - INFO - Number of rows
+2026-07-08 15:43:56,824 - INFO - Number Of Duplicate
+2026-07-08 15:43:59,031 - INFO - Show duplicate rows
+2026-07-08 15:43:59,792 - INFO - Number of rows after dropping duplicate
+2026-07-08 15:43:59,888 - INFO - Date Formatting
+2026-07-08 15:44:00,420 - INFO - Shoe DF with formattted data
+2026-07-08 15:44:00,809 - INFO - Show distinct counry name
+2026-07-08 15:44:01,357 - INFO - Show data with normalized country
+2026-07-08 15:44:01,359 - INFO - print column names
+2026-07-08 15:44:02,097 - INFO - Null count
+2026-07-08 15:44:02,124 - INFO - Filling null values
+2026-07-08 15:44:02,656 - INFO - Show DF
+2026-07-08 15:44:03,064 - INFO - Closing down clientserver connection
