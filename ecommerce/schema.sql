@@ -1,3 +1,5 @@
+create database if not exists ecommerce;
+use ecommerce;
 CREATE TABLE customers (
     customer_id INT,
     name VARCHAR(100),
@@ -19,3 +21,5 @@ CREATE TABLE orders (
     product_id INT,
     quantity INT
 );
+
+

@@ -1,0 +1,28 @@
+{
+    "total_requests": 100000,
+    "total_errors": 24945,
+    "overall_error_rate": 24.94,
+    "average_response_time_ms": 1024.64,
+    "top_failing_endpoints": [
+        {
+            "endpoint": "/products",
+            "failure_count": 3167
+        },
+        {
+            "endpoint": "/pay",
+            "failure_count": 3137
+        },
+        {
+            "endpoint": "/stock",
+            "failure_count": 3112
+        },
+        {
+            "endpoint": "/refund",
+            "failure_count": 3074
+        },
+        {
+            "endpoint": "/orders",
+            "failure_count": 2099
+        }
+    ]
+}

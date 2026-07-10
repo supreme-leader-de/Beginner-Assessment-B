@@ -1,0 +1,10 @@
+2026-07-08 16:02:43,223 - INFO - ETL Started
+2026-07-08 16:02:59,795 - INFO - Total Rows: 2100
+2026-07-08 16:02:59,940 - INFO - Total Columns: 5
+2026-07-08 16:03:09,255 - INFO - Duplicate Count: 100
+2026-07-08 16:03:09,256 - INFO - Duplicates Removed: 100
+2026-07-08 16:03:13,974 - INFO - Rows after Deduplication: 2000
+2026-07-08 16:03:19,042 - INFO - Normalized multiple country values to single value(US) 
+2026-07-08 16:03:19,589 - INFO - No. of NULL values in country column : 992
+2026-07-08 16:03:20,002 - INFO - Filled missing amount values with 0
+2026-07-08 16:03:21,932 - INFO - Output written succesfully

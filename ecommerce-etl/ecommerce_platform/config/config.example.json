@@ -1,0 +1,18 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 3306,
+        "database": "ecommerce_platform",
+        "user": "root",
+        "password": "YOUR_PASSWORD"
+    },
+    "paths": {
+        "orders": "data/raw/api_orders.json",
+        "customers": "data/raw/customers.csv",
+        "products": "data/raw/products.csv"
+    },
+    "logging": {
+        "log_file": "logs/pipeline.log",
+        "level": "INFO"
+    }
+}

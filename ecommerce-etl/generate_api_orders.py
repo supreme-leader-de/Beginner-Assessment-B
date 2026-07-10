@@ -16,7 +16,8 @@ for i in range(8000):
         "order_date": (start + timedelta(days=random.randint(0,60))).strftime("%Y-%m-%d")
     })
 
-with open("api_orders.json","w") as f:
+with open("data/raw/api_orders.json","w") as f:
     json.dump(orders, f)
 
 print("Generated full end-to-end dataset.")
+

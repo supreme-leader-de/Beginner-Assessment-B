@@ -1,0 +1,74 @@
+2026-07-09 11:34:07,185 - INFO - Logger is working!
+2026-07-09 11:42:39,783 - ERROR - Database connection failed: (pymysql.err.OperationalError) (1049, "Unknown database 'ecommerce_platform'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-09 11:47:11,634 - INFO - Database connection established successfully.
+2026-07-09 12:11:28,689 - INFO - Database connection established successfully.
+2026-07-09 12:11:28,844 - INFO - Loaded 8000 orders from JSON
+2026-07-09 12:11:29,488 - INFO - Orders inserted into orders_raw
+2026-07-09 12:15:36,627 - INFO - Database connection established successfully.
+2026-07-09 12:15:36,796 - INFO - Loaded 60000 customers.
+2026-07-09 12:15:40,120 - INFO - Customers inserted.
+2026-07-09 12:16:49,834 - INFO - Database connection established successfully.
+2026-07-09 12:16:50,124 - INFO - Loaded 5000 products.
+2026-07-09 12:16:50,661 - INFO - Products inserted.
+2026-07-09 12:28:45,341 - INFO - Database connection established successfully.
+2026-07-09 12:29:43,680 - INFO - Database connection established successfully.
+2026-07-09 12:29:43,734 - INFO - Loaded 8000 orders from JSON
+2026-07-09 12:29:44,636 - INFO - Orders inserted into orders_raw
+2026-07-09 12:29:44,920 - INFO - Loaded 60000 customers.
+2026-07-09 12:29:48,759 - INFO - Customers inserted.
+2026-07-09 12:29:48,774 - INFO - Loaded 5000 products.
+2026-07-09 12:29:49,062 - INFO - Products inserted.
+2026-07-09 13:17:41,156 - INFO - Orders: 8000
+2026-07-09 13:17:41,856 - INFO - Customers: 60000
+2026-07-09 13:17:42,185 - INFO - Products: 5000
+2026-07-09 13:17:42,258 - INFO - Closing down clientserver connection
+2026-07-09 13:25:44,652 - INFO - Spark Session Created
+2026-07-09 13:25:58,048 - INFO - Orders: 8000
+2026-07-09 13:25:58,672 - INFO - Customers: 60000
+2026-07-09 13:25:59,184 - INFO - Products: 5000
+2026-07-09 13:26:06,456 - INFO - Closing down clientserver connection
+2026-07-09 14:40:37,542 - INFO - Spark Session Created
+2026-07-09 14:40:59,699 - INFO - Orders: 8000
+2026-07-09 14:41:00,234 - INFO - Customers: 60000
+2026-07-09 14:41:00,982 - INFO - Products: 5000
+2026-07-09 14:41:06,995 - INFO - Duplicate Count: 0
+2026-07-09 14:41:06,995 - INFO - Duplicates Removed: 0
+2026-07-09 14:41:12,364 - INFO - Duplicate Count: 0
+2026-07-09 14:41:12,386 - INFO - Duplicates Removed: 0
+2026-07-09 14:41:14,518 - INFO - Duplicate Count: 0
+2026-07-09 14:41:14,524 - INFO - Duplicates Removed: 0
+2026-07-09 14:41:33,386 - INFO - Closing down clientserver connection
+2026-07-09 14:48:58,080 - INFO - Database connection established successfully.
+2026-07-09 14:52:07,858 - INFO - Database connection established successfully.
+2026-07-09 14:52:07,978 - INFO - Loaded 60000 customers.
+2026-07-09 15:11:53,804 - INFO - Database connection established successfully.
+2026-07-09 15:14:17,439 - INFO - Database connection established successfully.
+2026-07-09 15:14:17,607 - INFO - Loaded 55000 customers.
+2026-07-09 15:14:32,821 - INFO - Database connection established successfully.
+2026-07-09 15:16:08,586 - INFO - Database connection established successfully.
+2026-07-09 15:16:50,919 - INFO - Database connection established successfully.
+2026-07-09 15:16:51,035 - INFO - Loaded 55000 customers.
+2026-07-09 15:16:53,809 - INFO - Customers inserted.
+2026-07-09 15:30:53,144 - INFO - Spark Session Created
+2026-07-09 15:31:06,603 - INFO - Orders: 8000
+2026-07-09 15:31:07,290 - INFO - Customers: 55000
+2026-07-09 15:31:07,507 - INFO - Products: 5000
+2026-07-09 15:31:09,686 - INFO - Duplicate Count: 0
+2026-07-09 15:31:09,686 - INFO - Duplicates Removed: 0
+2026-07-09 15:31:13,704 - INFO - Duplicate Count: 0
+2026-07-09 15:31:13,707 - INFO - Duplicates Removed: 0
+2026-07-09 15:31:15,360 - INFO - Duplicate Count: 0
+2026-07-09 15:31:15,401 - INFO - Duplicates Removed: 0
+2026-07-09 15:31:55,227 - INFO - Closing down clientserver connection
+2026-07-09 15:53:25,774 - INFO - Spark Session Created
+2026-07-09 15:53:35,142 - INFO - Orders: 8000
+2026-07-09 15:53:35,671 - INFO - Customers: 55000
+2026-07-09 15:53:35,859 - INFO - Products: 5000
+2026-07-09 15:53:38,436 - INFO - Duplicate Count: 0
+2026-07-09 15:53:38,445 - INFO - Duplicates Removed: 0
+2026-07-09 15:53:43,767 - INFO - Duplicate Count: 0
+2026-07-09 15:53:43,826 - INFO - Duplicates Removed: 0
+2026-07-09 15:53:45,570 - INFO - Duplicate Count: 0
+2026-07-09 15:53:45,585 - INFO - Duplicates Removed: 0
+2026-07-09 15:54:32,574 - INFO - Closing down clientserver connection
