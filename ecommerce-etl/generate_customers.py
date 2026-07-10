@@ -30,12 +30,14 @@ df = pd.DataFrame(data, columns=[
 updates = df.sample(int(N*0.1))
 
 scd_records = []
-for _, row in updates.iterrows():
+for idx, row in updates.iterrows():
     change_date = datetime(2026,1,1)
-    row["is_current"] = False
-    row["effective_to"] = change_date.strftime("%Y-%m-%d")
-    scd_records.append(row)
 
+    # Original dataframe me old record close karo
+    df.loc[idx, "is_current"] = False
+    df.loc[idx, "effective_to"] = change_date.strftime("%Y-%m-%d")
+
+    # New SCD record add karo
     scd_records.append([
         row["customer_id"],
         row["name"],
@@ -47,6 +49,6 @@ for _, row in updates.iterrows():
     ])
 
 df = pd.concat([df, pd.DataFrame(scd_records, columns=df.columns)])
-df.to_csv("../data/raw/customers.csv", index=False)
+df.to_csv("customers.csv", index=False)
 
 print("Generated 50K customers + SCD records.")

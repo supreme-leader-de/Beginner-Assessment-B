@@ -1,0 +1,23 @@
+{
+    "average_response_time_ms": 1027.05,
+    "total_requests": 100000,
+    "total_errors": 24758,
+    "top_failing_services": [
+        {
+            "service": "payment",
+            "error_count": 6257
+        },
+        {
+            "service": "auth",
+            "error_count": 6193
+        },
+        {
+            "service": "inventory",
+            "error_count": 6182
+        },
+        {
+            "service": "order",
+            "error_count": 6126
+        }
+    ]
+}
